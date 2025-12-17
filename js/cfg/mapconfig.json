@@ -1,14 +1,14 @@
 {
-    "website_title": "Креативные индустрии Приморского края",
-    "city": "Приморский край",
-    "city_en": "Primorskiy krai",
-    "center": [45, 135],
-    "zoom": 7,
-    "minZoom": 6,
+    "website_title": "Креативные индустрии Самарской области",
+    "city": "Самарская область",
+    "city_en": "Samara oblast",
+    "center": [53.25, 49],
+    "zoom": 8,
+    "minZoom": 7,
     "maxZoom": 19,
     "extent": [
-        [50, 120],
-        [40, 150]
+        [56, 45],
+        [50, 56]
     ],
     "basemaps": { "Карта": "CartoDB.Positron", "Спутник": "Esri.WorldImagery" },
     "layers": [
